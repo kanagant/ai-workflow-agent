@@ -1,0 +1,8 @@
+Subject: Deployment timeline and tests
+
+Hi team,
+
+We need to finish the integration tests for the sensor ingest pipeline. Jordan, can you own the test harness? Please have the basic tests done by next Wednesday, April 14. Also, Alex should update the deploy script to include the new env var (SENSOR_REGION) before April 10. PM wants a demo the week of April 20 — we should prepare slides.
+
+Thanks,
+Morgan
